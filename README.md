@@ -1,0 +1,2 @@
+# Intelligent-Ticket-Raising-System-with-NLP-Based-Search-and-Recommendations
+Intelligent Ticket Raising System is an NLP-based web application that helps users find solutions to issues before raising a support ticket. Using TF-IDF and Cosine Similarity, it analyzes user queries, recommends relevant issues and solutions, reduces duplicate tickets, and improves support efficiency and user experience.
